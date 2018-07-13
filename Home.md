@@ -1,3 +1,3 @@
 Welcome to the Asteroidbasedisastersim wiki!
 
-[Dev-Blog](./development.md)
+[Dev-Blog](./development)
