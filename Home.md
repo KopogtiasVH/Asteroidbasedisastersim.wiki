@@ -12,4 +12,5 @@ My main goal is to try to create emotional bonds to characters which only exist 
 
 If this works well i will hook up the program to a thermal printer so you can keep your story for ever.
 
+##### Additional Wiki Pages
 [Dev-Blog](./development)
