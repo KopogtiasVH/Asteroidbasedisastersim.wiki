@@ -9,9 +9,16 @@ Today I added Name Generation for Streets, Corridors and Living Quarters and it 
 #### 23072018
 Working on this Monster has changed me. I started dreaming in code and think about this Project in every free Minute. Today I only wanted to implement one little feature I had in the back of my head and zoom. 4 and a half hours have gone by with nonstop coding. I'm really enjoying this since I understood so much. I'm still learning but I have a feeling I'm going somewhere.
 
+#### 25072018
+The Fighting System and the Base generation are almost done. The fighting needs some balancing as the winning ration right now is heavily ANARC favored with ca. 4:1 and very rarely a draw, i don't know exactly how i will fix that but maybe ANARC units should be weaker in general since most of them won't have prior combat training. I still need to implement hero auras and stuff, right now the Leader Units only have better stats than Goons and Troops.
+The BaseGeneration is working properly now, but I need to spread out the priorities further and make a new Name Generation for low priority big rooms, as the current one is way too limiting.
+
 ## What I learned so far
 #### 13072018
 C++ is unforgiving. Many things I've learned from other languages don't apply here, but I'm eager to learn more. I slowly get the feeling iI'm missing out a lot because I haven't touched Pointers yet, because I don't know how to. This seems to hold me back a lot and would make a lot of things i have to work around easier. BUT: The modular structure of my program will ensure easy upgradability and reusabilty to mix everything up in the end.
+
+#### 25072018
+Thank my past self for commenting so much. Since I switched from explicit casts to mostly pointers I had to rwrite a shitload of old code in this to work properly with all the new things. I was able to clean up lots of crap I coded because I didn't know any better. I'm learning a lot and to love this language. I can't wait for this to really click in me and I'll be able to use it like I do processing right now.
 
 
 [Back to Home](./Home)
