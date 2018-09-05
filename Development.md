@@ -21,6 +21,12 @@ I thought about the presentation of the story lately and boiled it down to two a
 
 Right now I'm implementing some kind of 'Quest' System to have something for the Leaders to instead of mindlessly walking the hallways until they eventually run into each other and beat the shit outof themselves. Their actions should have a real impact on the overall story.
 
+#### 05092018
+
+**The Quest System**
+
+The Quest System is responsible for the desires of the Agents roaming the base. If a Leader doesn't have a current quest his "quest" is to get a new one. Quests are divided in several categories: Personal, Military and Helping. The kind of quest a Leader is going to accept is determined by his personality. A pacifist Leader would never accept a military quest etc. These categories are further subdivided. Personal Quests contain _exploring_ and _recruiting_, military quests contain _securing_ and _hunting_ and helping quests contain _gathering ressources_ and _escorting VIPs_ for now. In the future I want to add some kind of _endgame quests_ which are really hard to fullfill and end the game, like destroying the whole base or ending the riots etc.
+
 ## What I learned so far
 #### 13072018
 C++ is unforgiving. Many things I've learned from other languages don't apply here, but I'm eager to learn more. I slowly get the feeling iI'm missing out a lot because I haven't touched Pointers yet, because I don't know how to. This seems to hold me back a lot and would make a lot of things i have to work around easier. BUT: The modular structure of my program will ensure easy upgradability and reusabilty to mix everything up in the end.
