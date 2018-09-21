@@ -31,12 +31,5 @@ The Quest System is responsible for the desires of the Agents roaming the base. 
 
 I just mastered the biggest obstacle yet: Pathfinding through the base system. I implemented a pathfinding algorithm to finally let the agents traverse through the base. It was extremely demanding and I got the nice help of a friend to help me. After intensive testing I can say it works and I'm quite happy with the result. Now I can finish the Quest-System and finally work on the desire dispensing, the second to last step in this journey
 
-## What I learned so far
-#### 13072018
-C++ is unforgiving. Many things I've learned from other languages don't apply here, but I'm eager to learn more. I slowly get the feeling iI'm missing out a lot because I haven't touched Pointers yet, because I don't know how to. This seems to hold me back a lot and would make a lot of things i have to work around easier. BUT: The modular structure of my program will ensure easy upgradability and reusabilty to mix everything up in the end.
-
-#### 25072018
-Thank my past self for commenting so much. Since I switched from explicit casts to mostly pointers I had to rwrite a shitload of old code in this to work properly with all the new things. I was able to clean up lots of crap I coded because I didn't know any better. I'm learning a lot and to love this language. I can't wait for this to really click in me and I'll be able to use it like I do processing right now.
-
 
 [Back to Home](./Home)
