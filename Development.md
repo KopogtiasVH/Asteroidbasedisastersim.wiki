@@ -31,5 +31,8 @@ The Quest System is responsible for the desires of the Agents roaming the base. 
 
 I just mastered the biggest obstacle yet: Pathfinding through the base system. I implemented a pathfinding algorithm to finally let the agents traverse through the base. It was extremely demanding and I got the nice help of a friend to help me. After intensive testing I can say it works and I'm quite happy with the result. Now I can finish the Quest-System and finally work on the desire dispensing, the second to last step in this journey
 
+#### 21092018
+All the basic quests are implemented now. The next step would be the desire dispension.
+
 
 [Back to Home](./Home)
