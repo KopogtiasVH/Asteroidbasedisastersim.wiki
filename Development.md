@@ -34,5 +34,8 @@ I just mastered the biggest obstacle yet: Pathfinding through the base system. I
 #### 21092018
 All the basic quests are implemented now. The next step would be the desire dispension.
 
+#### 02102018
+The Desire Dispension is implemented and working as intended, the next step would be the Desire Interpretation. This is one of the last steps i need to take! I'm very excited that I can finally see the finish line.
+
 
 [Back to Home](./Home)
